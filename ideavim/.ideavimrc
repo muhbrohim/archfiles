@@ -1,0 +1,81 @@
+" ---------------- General Settings ----------------
+" Use 'jk' as an alternative to Esc
+imap jk <Esc>
+
+" Enable relative line numbers (works in supported IdeaVim versions)
+set relativenumber
+
+" Map leader key to Space
+let mapleader = " "
+
+" ---------------- File Actions ----------------
+nnoremap <leader>w :w<CR>
+nnoremap <leader>q :q<CR>
+
+" ---------------- Split Navigation ----------------
+nnoremap <C-h> <C-w>h
+nnoremap <C-l> <C-w>l
+nnoremap <C-j> <C-w>j
+nnoremap <C-k> <C-w>k
+
+" ---------------- Line Movement ----------------
+nnoremap <A-j> :m +1<CR>
+nnoremap <A-k> :m -2<CR>
+inoremap <A-j> <Esc>:m +1<CR>gi
+inoremap <A-k> <Esc>:m -2<CR>gi
+
+" ---------------- Clipboard Mappings ----------------
+" IdeaVim uses IntelliJ's system clipboard, no need for 'set clipboard'
+vmap <leader>y "+y
+vmap <leader>d "+d
+nmap <leader>y "+yy
+nmap <leader>p "+p
+nmap <leader>P "+P
+vmap <leader>p "+p
+vmap <leader>P "+P
+
+" ---------------- Scrolling ----------------
+nmap <leader>D <C-d>
+nmap <leader>u <C-u>
+vmap <leader>D <C-d>
+vmap <leader>u <C-u>
+
+" ---------------- Tab/Editor Navigation ----------------
+nmap <leader>h :action PreviousTab<CR>
+nmap <leader>l :action NextTab<CR>
+nmap <leader>bd :action CloseEditor<CR>
+nnoremap <leader><leader> <C-Tab>
+
+" ---------------- IntelliJ Actions ----------------
+map <leader>e :action ActivateProjectToolWindow<CR>
+map <leader>o :action GotoEditor<CR>
+map <leader>r <Action>(RenameElement)
+map <leader>d <Action>(Debug)
+map <leader>c <Action>(Stop)
+map <leader>f <Action>(FindInPath)
+
+
+" --------- LSP-Like Navigation (IdeaVim) ---------
+
+" Go to definition (like 'gd')
+nmap gd :action GotoDeclaration<CR>
+
+" Go to implementation (like 'gi')
+nmap gi :action GotoImplementation<CR>
+
+" Go to type definition (like 'gt')
+nmap gt :action GotoTypeDeclaration<CR>
+
+" Go to references (like 'gr')
+nmap gr :action FindUsages<CR>
+
+" Show documentation (like 'K')
+nmap K :action QuickJavaDoc<CR>
+
+" Show parameter info
+nmap gk :action ParameterInfo<CR>
+
+" Navigate back / forward (like jumplist)
+nmap <C-o> :action Back<CR>
+nmap <C-i> :action Forward<CR>
+

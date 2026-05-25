@@ -1,0 +1,19 @@
+# Set your identity per machine, e.g.:
+#   git config --global user.email "you@example.com"
+#   git config --global user.name  "Your Name"
+#
+# [user]
+# 	email = you@example.com
+# 	name = Your Name
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[credential]
+	helper = cache --timeout=3600
+
+[url "git@github.com:"]
+	insteadOf = https://github.com/

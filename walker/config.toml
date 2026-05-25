@@ -1,0 +1,28 @@
+app_launch_prefix = ""
+terminal_title_flag = "--title"
+
+[search]
+  placeholder = "search ..."
+  delay       = 0
+  resume_last_query = false
+
+[list]
+  height        = 400
+  show_initial_entries = true
+  max_entries   = 50
+  always_show_actions = false
+
+[builtins.applications]
+  weight   = 5
+  hidden   = []
+
+[builtins.runner]
+  weight = 1
+  excludes = ["coreutils"]
+
+[builtins.calc]
+  weight = 1
+
+[builtins.websearch]
+  weight = 1
+  engines = ["duckduckgo"]

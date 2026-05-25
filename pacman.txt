@@ -1,0 +1,91 @@
+# Core repos -- installed via `sudo pacman -S --needed`.
+# Blank lines and # comments are ignored.
+
+# Base system & build
+base-devel
+git
+curl
+wget
+unzip
+zip
+man-db
+man-pages
+
+# Shell / prompt
+zsh
+oh-my-posh
+
+# Terminal & editors
+wezterm
+neovim
+ripgrep
+fd
+bat
+fzf
+zoxide
+eza
+yazi
+jq
+tree-sitter
+
+# Hyprland stack
+hyprland
+hyprlock
+hypridle
+hyprshot
+xdg-desktop-portal-hyprland
+uwsm
+waybar
+mako
+wl-clipboard
+cliphist
+grim
+slurp
+brightnessctl
+polkit-kde-agent
+qt5-wayland
+qt6-wayland
+xdg-user-dirs
+xdg-utils
+
+# Login & boot
+greetd
+greetd-tuigreet
+plymouth
+
+# Audio
+pipewire
+pipewire-pulse
+pipewire-alsa
+pipewire-jack
+wireplumber
+pavucontrol
+playerctl
+
+# Networking & VPN
+networkmanager
+network-manager-applet
+openconnect
+networkmanager-openconnect
+bluez
+bluez-utils
+blueman
+
+# Fonts
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+noto-fonts-cjk
+
+# Browser & misc desktop apps
+firefox
+nautilus
+
+# Dev tooling
+github-cli
+lazygit
+go
+nodejs
+npm
+python
+python-pip

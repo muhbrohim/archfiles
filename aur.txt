@@ -1,0 +1,5 @@
+# AUR packages -- installed via `paru -S --needed`.
+# Blank lines and # comments are ignored.
+
+walker-bin
+visual-studio-code-bin

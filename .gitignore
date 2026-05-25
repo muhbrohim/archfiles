@@ -1,0 +1,34 @@
+# Per-machine private overrides (matched anywhere)
+**/*.local
+**/*.local.*
+**/local.zsh
+**/quicklinks*.zsh
+**/.zshrc.local
+**/.zshenv.local
+
+# Secrets
+**/secrets.*
+**/*.env
+**/*.env.*
+**/*.key
+**/*.pem
+**/*.pfx
+**/*.p12
+**/*.crt
+**/id_rsa*
+
+# Backups
+*.bak
+pkglist.txt.bak
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs
+*.log

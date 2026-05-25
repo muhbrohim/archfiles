@@ -1,0 +1,24 @@
+#window {
+    background: rgba(40, 42, 54, 0.95);
+    color: #f8f8f2;
+    border: 2px solid #bd93f9;
+    border-radius: 8px;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+#search {
+    padding: 8px 12px;
+    color: #f8f8f2;
+    background: transparent;
+    border-bottom: 1px solid #44475a;
+}
+
+.item {
+    padding: 6px 12px;
+}
+
+.item:selected {
+    background: #44475a;
+    color: #ffffff;
+}
